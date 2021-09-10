@@ -1,5 +1,5 @@
 - Proyecto iniciado.
 
-- Licencia
+- Licencia.
 
 - Milestones y labels creados.
