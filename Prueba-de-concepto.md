@@ -1,1 +1,3 @@
-Milestones y labels creados.
+- Proyecto iniciado.
+
+- Milestones y labels creados.
