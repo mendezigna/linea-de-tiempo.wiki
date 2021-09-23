@@ -1,5 +1,7 @@
 # Prueba de concepto 
 
+## Casos de uso
+
 ![Casos de uso](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrama-casos-de-uso.drawio.png)
 
 ### Crear Punto:
@@ -23,3 +25,10 @@
 ### Visualizar linea de tiempo:
 * El usario navega entre las categorias.
 * Clikea una de las lineas de tiempo segun categoria.
+
+
+***
+
+## Diagrama de clases
+
+![diagrama-clases](https://github.com/mendezigna/linea-de-tiempo/blob/main/Diagrama-clases.drawio.png)
