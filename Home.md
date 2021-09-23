@@ -7,11 +7,12 @@
 
 ***
 > ## Indice
-> 1. [Prueba de concepto](https://github.com/mendezigna/linea-de-tiempo/wiki/Prueba-de-concepto)
-> 2. Entrega 1
-> 3. Entrega 2
-> 4. Entrega 3
-> 5. Entrega 4
+> 1. [Diagrama de Arquitectura](https://github.com/mendezigna/linea-de-tiempo/wiki/Diagrama-de-Arquitectura)
+> 2. [Prueba de concepto](https://github.com/mendezigna/linea-de-tiempo/wiki/Prueba-de-concepto)
+> 3. Entrega 1
+> 4. Entrega 2
+> 5. Entrega 3
+> 6. Entrega 4
 
 ***
 
