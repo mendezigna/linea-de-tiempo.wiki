@@ -2,7 +2,7 @@
 
 ## Casos de uso
 
-![Casos de uso](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrama-casos-de-uso.drawio.png)
+![Casos de uso](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrmaas/diagrama-casos-de-uso.drawio.png)
 
 ### Crear Punto:
 
@@ -31,4 +31,4 @@
 
 ## Diagrama de clases
 
-![diagrama-clases](https://github.com/mendezigna/linea-de-tiempo/blob/main/Diagrama-clases.drawio.png)
+![diagrama-clases](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrmaas/Diagrama-clases.drawio.png)
