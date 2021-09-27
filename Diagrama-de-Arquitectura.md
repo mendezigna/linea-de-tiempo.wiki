@@ -1,1 +1,1 @@
-![Diagrama de Arquitectura](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrmaas/DiagramaDeArquitectura.drawio.png)
+![Diagrama de Arquitectura](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrams/Diagrama-de-arquitectura.drawio.png)
