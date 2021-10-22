@@ -2,7 +2,7 @@
 
 ## Casos de uso
 
-![Casos de uso](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrams/diagrama-casos-de-uso-entrega2.drawio.png)
+![Casos de uso](https://github.com/mendezigna/linea-de-tiempo/blob/main/diagrams/diagrama-casos-de-uso-entrega-2.drawio.png)
 
 ### Crear Usuario:
  * El usuario hace click al botón de "Iniciar sesión"
