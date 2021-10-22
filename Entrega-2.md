@@ -52,4 +52,8 @@
  * Hace click en la linea de tiempo a eliminar
  * Hace click a la opción "Eliminar Linea"
 
+### Visualizar linea de tiempo
+ * El usuario, ya sea loggeado o no hace click la opción "Categorías" del header
+ * Hace click en cualquiera de las categorías
+ * Hace click en la linea que quiere visualizar
 
